@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="232" viewBox="0 0 856 232" role="img" aria-label="1,616 commits in 2026, mostly in private repositories. 122 days with commits, 336 pull requests and 604 issues.">
+<rect x=".5" y=".5" width="855" height="231" rx="14" fill="#101D32" stroke="#30455E"/>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="34" y="82" font-size="60" font-weight="700" fill="#F5FAFF" text-anchor="start">1,616</text>
+<text x="34" y="111" font-size="19" font-weight="700" fill="#F5FAFF" text-anchor="start">commits in 2026</text>
+<text x="34" y="133" font-size="14" font-weight="400" fill="#C5D6EB" text-anchor="start">mostly in private repositories</text>
+<text x="430" y="40" font-size="13" font-weight="400" fill="#C5D6EB" text-anchor="start">Commits per month</text>
+<path fill="#1E86E8" d="M436.3 190V182.3Q436.3 178.3 440.3 178.3H452.3Q456.3 178.3 456.3 182.3V190Z"/>
+<text x="446.333" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">J</text>
+<text x="479" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">F</text>
+<path fill="#1E86E8" d="M501.7 190V185.7Q501.7 181.7 505.7 181.7H517.7Q521.7 181.7 521.7 185.7V190Z"/>
+<text x="511.667" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">M</text>
+<path fill="#1E86E8" d="M534.3 190V189.4Q534.3 185.4 538.3 185.4H550.3Q554.3 185.4 554.3 189.4V190Z"/>
+<text x="544.333" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">A</text>
+<path fill="#1E86E8" d="M567.0 190V188.7Q567.0 184.7 571.0 184.7H583.0Q587.0 184.7 587.0 188.7V190Z"/>
+<text x="577" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">M</text>
+<path fill="#1E86E8" d="M599.7 190V167.8Q599.7 163.8 603.7 163.8H615.7Q619.7 163.8 619.7 167.8V190Z"/>
+<text x="609.667" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">J</text>
+<path fill="#1E86E8" d="M632.3 190V174.4Q632.3 170.4 636.3 170.4H648.3Q652.3 170.4 652.3 174.4V190Z"/>
+<text x="642.333" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">J</text>
+<path fill="#1E86E8" d="M665.0 190V190.0Q665.0 188.0 667.0 188.0H683.0Q685.0 188.0 685.0 190.0V190Z"/>
+<text x="675" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">A</text>
+<path fill="#1E86E8" d="M697.7 190V156.0Q697.7 152.0 701.7 152.0H713.7Q717.7 152.0 717.7 156.0V190Z"/>
+<text x="707.667" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">S</text>
+<path fill="#1E86E8" d="M730.3 190V161.5Q730.3 157.5 734.3 157.5H746.3Q750.3 157.5 750.3 161.5V190Z"/>
+<text x="740.333" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">O</text>
+<path fill="#1E86E8" d="M763.0 190V90.4Q763.0 86.4 767.0 86.4H779.0Q783.0 86.4 783.0 90.4V190Z"/>
+<text x="773" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">N</text>
+<path fill="#1E86E8" d="M795.7 190V72.0Q795.7 68.0 799.7 68.0H811.7Q815.7 68.0 815.7 72.0V190Z"/>
+<text x="805.667" y="60" font-size="13" font-weight="700" fill="#F5FAFF" text-anchor="middle">530</text>
+<text x="805.667" y="209" font-size="12" font-weight="400" fill="#C5D6EB" text-anchor="middle">D</text>
+<path d="M430 190.5H822" stroke="#4A6485"/>
+<text x="34" y="183" font-size="23" font-weight="700" fill="#F5FAFF" text-anchor="start">122</text>
+<text x="34" y="203" font-size="13" font-weight="400" fill="#C5D6EB" text-anchor="start">days with commits</text>
+<text x="172" y="183" font-size="23" font-weight="700" fill="#F5FAFF" text-anchor="start">336</text>
+<text x="172" y="203" font-size="13" font-weight="400" fill="#C5D6EB" text-anchor="start">pull requests</text>
+<text x="282" y="183" font-size="23" font-weight="700" fill="#F5FAFF" text-anchor="start">604</text>
+<text x="282" y="203" font-size="13" font-weight="400" fill="#C5D6EB" text-anchor="start">issues</text>
+</g>
+</svg>
